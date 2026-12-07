@@ -1,0 +1,15 @@
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\bin\Debug\net10.0\AgendaTelefonica.Infrastructure.deps.json
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\bin\Debug\net10.0\AgendaTelefonica.Infrastructure.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\bin\Debug\net10.0\AgendaTelefonica.Infrastructure.pdb
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.AssemblyInfo.cs
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\refint\AgendaTelefonica.Infrastructure.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTelefonica.Infrastructure.pdb
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\ref\AgendaTelefonica.Infrastructure.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\obj\Debug\net10.0\AgendaTe.249F8314.Up2Date
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\bin\Debug\net10.0\AgendaTelefonica.Domain.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Infrastructure\bin\Debug\net10.0\AgendaTelefonica.Domain.pdb

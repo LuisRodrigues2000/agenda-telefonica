@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AgendaTelefonica.Application/1.0.0": {
+        "dependencies": {
+          "AgendaTelefonica.Domain": "1.0.0"
+        },
+        "runtime": {
+          "AgendaTelefonica.Application.dll": {}
+        }
+      },
+      "AgendaTelefonica.Domain/1.0.0": {
+        "runtime": {
+          "AgendaTelefonica.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AgendaTelefonica.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AgendaTelefonica.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

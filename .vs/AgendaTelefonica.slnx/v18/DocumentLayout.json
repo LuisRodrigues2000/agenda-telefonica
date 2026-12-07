@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.ui\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|solutionrelative:agendatelefonica.ui\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.ui\\agendatelefonica.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|solutionrelative:agendatelefonica.ui\\agendatelefonica.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|solutionrelative:agendatelefonica.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E0A915-3C91-48BD-B7D2-BC52CBBCC2C0}|AgendaTelefonica.Application\\AgendaTelefonica.Application.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.application\\services\\agendaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E0A915-3C91-48BD-B7D2-BC52CBBCC2C0}|AgendaTelefonica.Application\\AgendaTelefonica.Application.csproj|solutionrelative:agendatelefonica.application\\services\\agendaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A3D682-EE71-4F8C-82A2-B21A5246B308}|AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.infrastructure\\externalservices\\agendaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50A3D682-EE71-4F8C-82A2-B21A5246B308}|AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj|solutionrelative:agendatelefonica.infrastructure\\externalservices\\agendaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|solutionrelative:agendatelefonica.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD939F39-B733-400C-B592-C91AED897DFB}|AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj|solutionrelative:agendatelefonica.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E0A915-3C91-48BD-B7D2-BC52CBBCC2C0}|AgendaTelefonica.Application\\AgendaTelefonica.Application.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.application\\interfaces\\iagendaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E0A915-3C91-48BD-B7D2-BC52CBBCC2C0}|AgendaTelefonica.Application\\AgendaTelefonica.Application.csproj|solutionrelative:agendatelefonica.application\\interfaces\\iagendaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E0A915-3C91-48BD-B7D2-BC52CBBCC2C0}|AgendaTelefonica.Application\\AgendaTelefonica.Application.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.application\\exceptions\\validacaoappexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E0A915-3C91-48BD-B7D2-BC52CBBCC2C0}|AgendaTelefonica.Application\\AgendaTelefonica.Application.csproj|solutionrelative:agendatelefonica.application\\exceptions\\validacaoappexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A3D682-EE71-4F8C-82A2-B21A5246B308}|AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.infrastructure\\models\\erroapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50A3D682-EE71-4F8C-82A2-B21A5246B308}|AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj|solutionrelative:agendatelefonica.infrastructure\\models\\erroapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50A3D682-EE71-4F8C-82A2-B21A5246B308}|AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.infrastructure\\agendatelefonica.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{50A3D682-EE71-4F8C-82A2-B21A5246B308}|AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj|solutionrelative:agendatelefonica.infrastructure\\agendatelefonica.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E98EFD-C5A7-4714-B323-C26787DCEC83}|AgendaTelefonica.Domain\\AgendaTelefonica.Domain.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.domain\\interfaces\\iagendaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E98EFD-C5A7-4714-B323-C26787DCEC83}|AgendaTelefonica.Domain\\AgendaTelefonica.Domain.csproj|solutionrelative:agendatelefonica.domain\\interfaces\\iagendaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E98EFD-C5A7-4714-B323-C26787DCEC83}|AgendaTelefonica.Domain\\AgendaTelefonica.Domain.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.domain\\exceptions\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E98EFD-C5A7-4714-B323-C26787DCEC83}|AgendaTelefonica.Domain\\AgendaTelefonica.Domain.csproj|solutionrelative:agendatelefonica.domain\\exceptions\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E98EFD-C5A7-4714-B323-C26787DCEC83}|AgendaTelefonica.Domain\\AgendaTelefonica.Domain.csproj|c:\\users\\luis.csrodrigues\\source\\repos\\agendatelefonica\\agendatelefonica.domain\\entities\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E98EFD-C5A7-4714-B323-C26787DCEC83}|AgendaTelefonica.Domain\\AgendaTelefonica.Domain.csproj|solutionrelative:agendatelefonica.domain\\entities\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgendaTelefonica.UI",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj",
+              "RelativeDocumentMoniker": "AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj",
+              "RelativeToolTip": "AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T23:21:59.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.UI\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Form1.Designer.cs",
+              "RelativeToolTip": "AgendaTelefonica.UI\\Form1.Designer.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwFUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:07:32.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Form1.cs",
+              "RelativeToolTip": "AgendaTelefonica.UI\\Form1.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAqwG4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:06:24.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Program.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Program.cs",
+              "RelativeToolTip": "AgendaTelefonica.UI\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwB4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:05:41.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AgendaAppService.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Application\\Services\\AgendaAppService.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Application\\Services\\AgendaAppService.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Application\\Services\\AgendaAppService.cs",
+              "RelativeToolTip": "AgendaTelefonica.Application\\Services\\AgendaAppService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:02:15.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAgendaAppService.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Application\\Interfaces\\IAgendaAppService.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Application\\Interfaces\\IAgendaAppService.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Application\\Interfaces\\IAgendaAppService.cs",
+              "RelativeToolTip": "AgendaTelefonica.Application\\Interfaces\\IAgendaAppService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:01:57.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ValidacaoAppException.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Application\\Exceptions\\ValidacaoAppException.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Application\\Exceptions\\ValidacaoAppException.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Application\\Exceptions\\ValidacaoAppException.cs",
+              "RelativeToolTip": "AgendaTelefonica.Application\\Exceptions\\ValidacaoAppException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T23:01:44.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AgendaClient.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Infrastructure\\ExternalServices\\AgendaClient.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Infrastructure\\ExternalServices\\AgendaClient.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Infrastructure\\ExternalServices\\AgendaClient.cs",
+              "RelativeToolTip": "AgendaTelefonica.Infrastructure\\ExternalServices\\AgendaClient.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAiwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:59:17.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErroApi.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Infrastructure\\Models\\ErroApi.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Infrastructure\\Models\\ErroApi.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Infrastructure\\Models\\ErroApi.cs",
+              "RelativeToolTip": "AgendaTelefonica.Infrastructure\\Models\\ErroApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:59:05.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\Form1.cs [Projeto]",
+              "RelativeToolTip": "AgendaTelefonica.UI\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:52:49.222Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AgendaTelefonica.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj",
+              "RelativeToolTip": "AgendaTelefonica.Infrastructure\\AgendaTelefonica.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T22:58:31.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAgendaClient.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Domain\\Interfaces\\IAgendaClient.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Domain\\Interfaces\\IAgendaClient.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Domain\\Interfaces\\IAgendaClient.cs",
+              "RelativeToolTip": "AgendaTelefonica.Domain\\Interfaces\\IAgendaClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:57:22.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiException.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Domain\\Exceptions\\ApiException.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Domain\\Exceptions\\ApiException.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Domain\\Exceptions\\ApiException.cs",
+              "RelativeToolTip": "AgendaTelefonica.Domain\\Exceptions\\ApiException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:56:57.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Contato.cs",
+              "DocumentMoniker": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Domain\\Entities\\Contato.cs",
+              "RelativeDocumentMoniker": "AgendaTelefonica.Domain\\Entities\\Contato.cs",
+              "ToolTip": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.Domain\\Entities\\Contato.cs",
+              "RelativeToolTip": "AgendaTelefonica.Domain\\Entities\\Contato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:56:24.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

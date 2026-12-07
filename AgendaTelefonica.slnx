@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AgendaTelefonica.Application/AgendaTelefonica.Application.csproj" />
+  <Project Path="AgendaTelefonica.Domain/AgendaTelefonica.Domain.csproj" />
+  <Project Path="AgendaTelefonica.Infrastructure/AgendaTelefonica.Infrastructure.csproj" />
+  <Project Path="AgendaTelefonica.UI/AgendaTelefonica.UI.csproj" />
+</Solution>

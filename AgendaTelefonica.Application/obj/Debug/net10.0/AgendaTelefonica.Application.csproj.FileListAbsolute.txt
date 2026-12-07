@@ -1,0 +1,15 @@
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\bin\Debug\net10.0\AgendaTelefonica.Application.deps.json
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\bin\Debug\net10.0\AgendaTelefonica.Application.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\bin\Debug\net10.0\AgendaTelefonica.Application.pdb
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.AssemblyInfoInputs.cache
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.AssemblyInfo.cs
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.csproj.CoreCompileInputs.cache
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\refint\AgendaTelefonica.Application.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.pdb
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\ref\AgendaTelefonica.Application.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTe.47A6C3D0.Up2Date
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\bin\Debug\net10.0\AgendaTelefonica.Domain.dll
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\bin\Debug\net10.0\AgendaTelefonica.Domain.pdb
+C:\Users\luis.csrodrigues\source\repos\AgendaTelefonica\AgendaTelefonica.Application\obj\Debug\net10.0\AgendaTelefonica.Application.csproj.AssemblyReference.cache

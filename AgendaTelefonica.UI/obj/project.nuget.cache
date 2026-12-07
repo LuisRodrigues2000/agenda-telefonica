@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "ECM3x0IJ+XM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\luis.csrodrigues\\source\\repos\\AgendaTelefonica\\AgendaTelefonica.UI\\AgendaTelefonica.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\luis.csrodrigues\\.nuget\\packages\\guna.ui2.winforms\\2.0.5.1\\guna.ui2.winforms.2.0.5.1.nupkg.sha512",
+    "C:\\Users\\luis.csrodrigues\\.nuget\\packages\\system.io.pipelines\\11.0.0\\system.io.pipelines.11.0.0.nupkg.sha512",
+    "C:\\Users\\luis.csrodrigues\\.nuget\\packages\\system.management\\10.0.14\\system.management.10.0.14.nupkg.sha512",
+    "C:\\Users\\luis.csrodrigues\\.nuget\\packages\\system.net.http.json\\11.0.0\\system.net.http.json.11.0.0.nupkg.sha512",
+    "C:\\Users\\luis.csrodrigues\\.nuget\\packages\\system.text.encodings.web\\11.0.0\\system.text.encodings.web.11.0.0.nupkg.sha512",
+    "C:\\Users\\luis.csrodrigues\\.nuget\\packages\\system.text.json\\11.0.0\\system.text.json.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
