@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AgendaTelefonica.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aebfd9f9a5d2156e606cc926eee08f91e21fbac4")]
 [assembly: System.Reflection.AssemblyProductAttribute("AgendaTelefonica.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AgendaTelefonica.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
